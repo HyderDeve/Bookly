@@ -7,3 +7,6 @@ ENV/
 env.bak/
 venv.bak/
 .pytest_cache
+Bookly Architecture Diagram.png
+bookly_report.pdf
+Introduction.docx
