@@ -1,6 +1,5 @@
 from fastapi import APIRouter, status, Depends
 from sqlmodel.ext.asyncio.session import AsyncSession
-from fastapi.exceptions import HTTPException
 from typing import List
 from .structs import BookUpdateModel, BookCreateModel, BookResponse, BookDetailResponse
 from src.db.main import get_session
